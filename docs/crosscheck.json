@@ -1,16 +1,54 @@
 {
- "source_ok": 379,
- "source_none": 0,
+ "source_ok": 552,
+ "source_none": 2,
  "fixed_last": [],
  "excluded": [
   "TIGER 배당커버드콜액티브 (1년)",
   "RISE 코리아밸류업위클리고정커버드콜 (1년)"
  ],
- "no_source_markets": [],
+ "no_source_markets": [
+  "CA",
+  "DE",
+  "GB",
+  "SG"
+ ],
  "added_days": [
-  "KODEX 26-12 금융채(AA-이상)액티브 (+12-07)"
+  "ARK Innovation ETF (+12-08)",
+  "First Trust NASDAQ Cybersecurity ETF (+12-08)",
+  "Amplify Lithium & Battery Technology ETF (+12-08)",
+  "Global X US Infrastructure Development ETF (+12-08)",
+  "Global X Robotics and Artificial Intelligence ETF (+12-08)",
+  "ROBO Global Robotics and Automation Index ETF (+12-08)",
+  "ARK Autonomous Technology & Robotics ETF (+12-08)",
+  "iShares Core Dividend Growth ETF (+12-08)",
+  "JPMorgan Equity Premium Income ETF (+12-08)",
+  "State Street Com Svc Sel Sec SPDR ETF (+12-08)",
+  "State Street Real Estate Select Sector SPDR ETF (+12-08)",
+  "iShares MSCI India ETF (+12-08)",
+  "KraneShares CSI China Internet ETF (+12-08)",
+  "KODEX 26-12 금융채(AA-이상)액티브 (+12-07)",
+  "iShares Core MSCI EAFE ETF (+12-08)",
+  "iShares Core MSCI Emerging Markets ETF (+12-08)",
+  "Vanguard Total International Bond ETF (+12-08)",
+  "Invesco NASDAQ 100 ETF (+12-08)",
+  "DFA US Core Equity 2 ETF (+12-08)",
+  "iShares Core MSCI Total International Stock ETF (+12-08)",
+  "Vanguard Tax-Exempt Bond ETF (+12-08)",
+  "iShares Core Universal USD Bond ETF (+12-08)",
+  "iShares MSCI USA Quality Factor ETF (+12-08)",
+  "iShares US Treasury Bond ETF (+12-08)",
+  "JPMorgan Nasdaq Equity Premium Income ETF (+12-08)",
+  "Ishares US Equity Factor Rotation Active ETF (+12-08)",
+  "Avantis US Small Cap Value ETF (+12-08)",
+  "Schwab Fundamental US Large Company ETF (+12-08)",
+  "iShares Broad USD High Yield Corporate Bond ETF (+12-08)",
+  "DFA Dimensional US Equity Market ETF (+12-08)"
  ],
  "replaced": [],
+ "stale_why": [
+  "518880.SS: 네이버 자료 없음",
+  "513100.SS: 네이버 자료 없음"
+ ],
  "stale_excluded": [
   "KODEX 26-12 금융채(AA-이상)액티브 (12/07까지)"
  ]
