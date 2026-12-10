@@ -1,12 +1,26 @@
 {
- "source_ok": 11,
- "source_none": 0,
+ "source_ok": 552,
+ "source_none": 2,
  "fixed_last": [],
- "excluded": [],
- "no_source_markets": [],
- "added_days": [],
+ "excluded": [
+  "TIGER 배당커버드콜액티브 (1년)",
+  "RISE 코리아밸류업위클리고정커버드콜 (1년)"
+ ],
+ "no_source_markets": [
+  "CA",
+  "DE",
+  "GB",
+  "SG"
+ ],
+ "added_days": [
+  "KODEX 26-12 금융채(AA-이상)액티브 (+12-07)"
+ ],
  "replaced": [],
+ "stale_why": [
+  "518880.SS: 네이버 자료 없음",
+  "513100.SS: 네이버 자료 없음"
+ ],
  "stale_excluded": [
-  "KODEX 26-12 금융채(AA-이상)액티브 (12/04까지)"
+  "KODEX 26-12 금융채(AA-이상)액티브 (12/07까지)"
  ]
 }
