@@ -1,5 +1,7 @@
 name: ETF 추천 봇
 
+run-name: ${{ inputs.slot && format('{0} · 빠진 예약 대신 실행 ({1})', github.workflow, inputs.slot) || github.workflow }}
+
 on:
   schedule:
     # GitHub 예약은 30분~1시간씩 늦게 시작할 때가 많아서:
@@ -33,6 +35,11 @@ on:
         required: false
         default: false
         type: boolean
+      slot:
+        description: "(예약 지킴이가 씀) GitHub가 빼먹은 예약 시각 — 사람은 비워 두세요"
+        required: false
+        default: ""
+        type: string
   push:                   # 종목 목록이나 코드를 고치면 바로 한 번 실행
     branches: [main]
     paths: ["etf_bot.py", "newscard.py", "requirements.txt", "etfs.csv", "reasons.json", "crosscheck.py", ".github/workflows/etf-bot.yml", "pricecache.py"]
@@ -55,7 +62,7 @@ jobs:
       - name: 이번 실행이 할 일 정하기
         id: plan
         run: |
-          S="${{ github.event.schedule }}"
+          S="${{ github.event.schedule || inputs.slot }}"   # 지킴이가 대신 부르면 slot 에 빠진 예약 시각이 와요
           M="${{ inputs.close_market }}"; NB=""; KEY=""
           case "$S" in
             "17 21 * * 1-5"|"47 21 * * 1-5") M=""; NB="06:30"; KEY="morning";;
