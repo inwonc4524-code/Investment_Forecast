@@ -1,29 +1,10 @@
 {
- "source_ok": 552,
- "source_none": 2,
+ "source_ok": 11,
+ "source_none": 0,
  "fixed_last": [],
- "excluded": [
-  "TIGER 배당커버드콜액티브 (1년)",
-  "RISE 코리아밸류업위클리고정커버드콜 (1년)"
- ],
- "no_source_markets": [
-  "CA",
-  "DE",
-  "GB",
-  "SG"
- ],
+ "excluded": [],
+ "no_source_markets": [],
  "added_days": [
-  "KODEX 26-12 금융채(AA-이상)액티브 (+12-07)",
-  "Huatai-PB CSI 300 ETF (+12-10)",
-  "ChinaAMC China 50 ETF (+12-10)",
-  "China Southern CSI 500 Index ETF (+12-10)",
-  "E Fund ChiNext ETF (+12-10)",
-  "ChinaAMC SSE Science &Tech Innov Board 50 ETF (+12-10)",
-  "CPIC CSI All Share Semicon & Eqpt Idx ETF (+12-10)",
-  "Guotai CSI All Share Invt Bkg & Brokerage ETF (+12-10)",
-  "Hwabao WP CSI Medical Service Index ETF (+12-10)",
-  "Huatai-PineBridge Photovoltaic Industry Idx ETF (+12-10)",
-  "Huatai-PineBridge SSE Dividend ETF (+12-10)",
   "Tracker Fund of Hong Kong (+12-10)",
   "Hang Seng China Enterprises Index ETF (+12-10)",
   "CSOP Hang Seng TECH Index ETF HKD (+12-10)",
@@ -32,40 +13,12 @@
   "ChinaAMC CSI 300 Index ETF (+12-10)",
   "GLOBAL X HANG SENG HIGH DIV YIELD ETF (+12-10)",
   "SPDR Gold Shares (+12-10)",
-  "ChinaAMC CSI New Energy Vehicles Index ETF (+12-10)",
-  "GF CNI NEV Battery Index ETF (+12-10)",
-  "ChinaAMC CSI Robot Index ETF (+12-10)",
-  "E Fund CSI Artificial Intelligence Index ETF (+12-10)",
-  "Guotai CSI National Defense ETF (+12-10)",
-  "E Fund CSI 300 Pharmaceutical Index ETF (+12-10)",
-  "Penghua CSI Alcoholic Drink Index ETF (+12-10)",
-  "China Universal CSI Consumption Index ETF (+12-10)",
   "iShares Hang Seng TECH ETF (+12-10)",
   "iShares Core MSCI China ETF (+12-10)",
-  "iShares Core SENSEX India ETF (+12-10)",
-  "Nomura NF Nikkei 225 ETF (+12-10)",
-  "Amova Listed IDX Fund 225 (+12-10)",
-  "Nomura NF TOPIX ETF (+12-10)",
-  "MUAM MAXIS TOPIX ETF (+12-10)",
-  "BRJ iShares Core TOPIX ETF (+12-10)",
-  "Simplex TSE Growth 250 ETF (+12-10)",
-  "GlobalX Japan Semiconductor ETF (+12-10)",
-  "Nomura NF TOPIX Banks ETF (+12-10)",
-  "Nomura NF Nikkei225 High Div Yield Stock50 Idx ETF (+12-10)",
-  "BRJ iShares MSCI Japan High Dividend ETF (+12-10)",
-  "Nomura NF REIT Index ETF (+12-10)",
-  "Nomura NF NASDAQ-100(R) (Unhedged) ETF (+12-10)",
-  "MUAM MAXIS US Equity (S&P500) ETF (+12-10)",
-  "Japan Physical Gold ETF (+12-10)"
+  "iShares Core SENSEX India ETF (+12-10)"
  ],
  "replaced": [],
- "stale_why": [
-  "518880.SS: 네이버 자료 없음",
-  "513100.SS: 네이버 자료 없음"
- ],
  "stale_excluded": [
-  "금 ETF (화안) (12/09까지)",
-  "나스닥100 ETF (궈타이) (12/09까지)",
-  "KODEX 26-12 금융채(AA-이상)액티브 (12/07까지)"
+  "KODEX 26-12 금융채(AA-이상)액티브 (12/04까지)"
  ]
 }
