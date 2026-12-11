@@ -109,8 +109,11 @@ def satisfied(runs, due, expr, uses_slot):
     for r in runs:
         if parse(r["created_at"]) < due - MATCH:
             continue
+        if r["event"] == "schedule":
+            return True               # 예약 실행이 그 뒤에 돌았음
         if r["event"] != "workflow_dispatch":
-            return True               # 예약·push 실행이 그 뒤에 돌았음
+            continue                  # push 실행은 알림을 안 보내요 → '돌았다'로 치지 않아요
+                                      # (2026-12-11 17:57 '이유 업데이트' push 때문에 홍콩 알림을 놓침)
         if not uses_slot or expr in (r.get("display_title") or ""):
             return True               # 지킴이(또는 사람)가 이미 대신 돌림
     return False
