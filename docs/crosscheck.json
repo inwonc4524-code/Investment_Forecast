@@ -1,17 +1,60 @@
 {
- "source_ok": 18,
+ "source_ok": 552,
  "source_none": 2,
  "fixed_last": [],
- "excluded": [],
- "no_source_markets": [],
- "added_days": [],
- "replaced": [],
+ "excluded": [
+  "TIGER 배당커버드콜액티브 (1년)",
+  "RISE 코리아밸류업위클리고정커버드콜 (1년)"
+ ],
+ "no_source_markets": [
+  "CA",
+  "DE",
+  "GB",
+  "SG"
+ ],
+ "added_days": [
+  "KODEX 26-12 금융채(AA-이상)액티브 (+12-07)"
+ ],
+ "replaced": [
+  "TIGER MSCI Korea TR (야후 가격이 이상해서 최근 270일을 네이버 값으로)",
+  "TIGER 200TR (야후 가격이 이상해서 최근 270일을 네이버 값으로)"
+ ],
  "stale_why": [
   "518880.SS: 네이버 자료 없음",
   "513100.SS: 네이버 자료 없음"
  ],
  "stale_excluded": [
-  "iShares Core SENSEX India ETF (12/09까지)",
-  "KODEX 26-12 금융채(AA-이상)액티브 (12/04까지)"
+  "KODEX 26-12 금융채(AA-이상)액티브 (12/07까지)",
+  "iShares Core DAX (12/09까지)",
+  "iShares EURO STOXX 50 (12/09까지)",
+  "iShares STOXX Europe 600 (12/09까지)",
+  "iShares STOXX Europe 600 은행 (12/09까지)",
+  "iShares Core S&P 500 (12/09까지)",
+  "iShares 나스닥100 (12/09까지)",
+  "iShares Core MSCI World (12/09까지)",
+  "Vanguard FTSE All-World (12/09까지)",
+  "iShares Core MSCI 신흥국 (12/09까지)",
+  "iShares 글로벌 클린에너지 (12/09까지)",
+  "Xetra-Gold (12/09까지)",
+  "SPDR 스트레이츠타임스지수 (12/09까지)",
+  "Nikko AM 스트레이츠타임스지수 (12/09까지)",
+  "Lion-Phillip 싱가포르 리츠 (12/09까지)",
+  "Nikko AM 아시아 리츠 (12/09까지)",
+  "ABF 싱가포르 채권 (12/09까지)",
+  "Nikko AM 싱가포르 회사채 (12/09까지)",
+  "SPDR S&P 500 (싱가포르) (12/09까지)",
+  "SPDR Gold (싱가포르) (12/09까지)",
+  "iShares Core FTSE 100 (12/09까지)",
+  "Vanguard FTSE 100 (12/09까지)",
+  "Vanguard FTSE 250 (12/09까지)",
+  "iShares 영국 배당 (12/09까지)",
+  "iShares 영국 부동산 (12/09까지)",
+  "iShares 영국 국채 (12/09까지)",
+  "Vanguard S&P 500 (영국) (12/09까지)",
+  "Invesco 나스닥100 (영국) (12/09까지)",
+  "Vanguard FTSE All-World (영국) (12/09까지)",
+  "iShares Core MSCI World (영국) (12/09까지)",
+  "iShares 글로벌 클린에너지 (영국) (12/09까지)",
+  "iShares 금 현물 (영국) (12/09까지)"
  ]
 }
