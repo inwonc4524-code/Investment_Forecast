@@ -1,13 +1,14 @@
 {
- "source_ok": 378,
- "source_none": 0,
+ "source_ok": 18,
+ "source_none": 2,
  "fixed_last": [],
- "excluded": [
-  "TIGER 배당커버드콜액티브 (1년)",
-  "RISE 코리아밸류업위클리고정커버드콜 (1년)"
- ],
+ "excluded": [],
  "no_source_markets": [],
  "added_days": [],
  "replaced": [],
+ "stale_why": [
+  "518880.SS: 네이버 자료 없음",
+  "513100.SS: 네이버 자료 없음"
+ ],
  "stale_excluded": []
 }
