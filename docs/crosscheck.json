@@ -1,8 +1,11 @@
 {
- "source_ok": 11,
+ "source_ok": 378,
  "source_none": 0,
  "fixed_last": [],
- "excluded": [],
+ "excluded": [
+  "TIGER 배당커버드콜액티브 (1년)",
+  "RISE 코리아밸류업위클리고정커버드콜 (1년)"
+ ],
  "no_source_markets": [],
  "added_days": [],
  "replaced": [],
