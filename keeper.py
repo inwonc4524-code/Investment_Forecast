@@ -106,16 +106,18 @@ def due_slots(crons, now):
 
 
 def satisfied(runs, due, expr, uses_slot):
+    tag = f"({expr})"   # 괄호까지 맞춰요 — '7 11 * * 1-5' 가 '37 11 * * 1-5' 안에 들어 있어서 (2026-12-19)
     for r in runs:
         if parse(r["created_at"]) < due - MATCH:
             continue
-        if r["event"] == "schedule":
-            return True               # 예약 실행이 그 뒤에 돌았음
-        if r["event"] != "workflow_dispatch":
+        if r["event"] not in ("schedule", "workflow_dispatch"):
             continue                  # push 실행은 알림을 안 보내요 → '돌았다'로 치지 않아요
                                       # (2026-12-11 17:57 '이유 업데이트' push 때문에 홍콩 알림을 놓침)
-        if not uses_slot or expr in (r.get("display_title") or ""):
-            return True               # 지킴이(또는 사람)가 이미 대신 돌림
+        if not uses_slot or tag in (r.get("display_title") or ""):
+            return True               # 같은 예약(cron)이 돌았음 — 진짜 예약이든 대신 실행이든
+        # 2026-12-19: GitHub 예약이 5~21시간씩 늦게 오면서, 어제 저녁 예약(20:07)이 오늘 17:31 에 도착한 것을
+        # '홍콩 17:27 예약이 돌았다'로 착각해 12/15 홍콩 마감 알림을 놓쳤어요. 이제 예약 실행도 제목의 cron 이
+        # 같아야 '돌았다'로 쳐요 (봇 작업 run-name 에 github.event.schedule 을 넣음).
     return False
 
 

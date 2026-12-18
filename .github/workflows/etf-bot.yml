@@ -1,6 +1,7 @@
 name: ETF 추천 봇
 
-run-name: ${{ inputs.slot && format('{0} · 빠진 예약 대신 실행 ({1})', github.workflow, inputs.slot) || github.workflow }}
+# 예약 실행 제목에도 어느 예약인지(cron) 넣어요 — 지킴이가 몇 시간 늦게 온 '다른 예약'을 '이 예약이 돌았다'로 착각하지 않게 (2026-12-19)
+run-name: ${{ inputs.slot && format('{0} · 빠진 예약 대신 실행 ({1})', github.workflow, inputs.slot) || github.event.schedule && format('{0} · 예약 ({1})', github.workflow, github.event.schedule) || github.workflow }}
 
 on:
   schedule:
