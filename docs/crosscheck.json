@@ -13,11 +13,44 @@
   "GB",
   "SG"
  ],
- "added_days": [],
+ "added_days": [
+  "Huatai-PB CSI 300 ETF (+12-17)",
+  "ChinaAMC China 50 ETF (+12-17)",
+  "China Southern CSI 500 Index ETF (+12-17)",
+  "E Fund ChiNext ETF (+12-17)",
+  "ChinaAMC SSE Science &Tech Innov Board 50 ETF (+12-17)",
+  "CPIC CSI All Share Semicon & Eqpt Idx ETF (+12-17)",
+  "Guotai CSI All Share Invt Bkg & Brokerage ETF (+12-17)",
+  "Hwabao WP CSI Medical Service Index ETF (+12-17)",
+  "Huatai-PineBridge Photovoltaic Industry Idx ETF (+12-17)",
+  "Huatai-PineBridge SSE Dividend ETF (+12-17)",
+  "Tracker Fund of Hong Kong (+12-17)",
+  "Hang Seng China Enterprises Index ETF (+12-17)",
+  "CSOP Hang Seng TECH Index ETF HKD (+12-17)",
+  "Hang Seng TECH Index ETF HKD (+12-17)",
+  "iShares FTSE China A50 ETF (+12-17)",
+  "ChinaAMC CSI 300 Index ETF (+12-17)",
+  "GLOBAL X HANG SENG HIGH DIV YIELD ETF (+12-17)",
+  "SPDR Gold Shares (+12-17)",
+  "ChinaAMC CSI New Energy Vehicles Index ETF (+12-17)",
+  "GF CNI NEV Battery Index ETF (+12-17)",
+  "ChinaAMC CSI Robot Index ETF (+12-17)",
+  "E Fund CSI Artificial Intelligence Index ETF (+12-17)",
+  "Guotai CSI National Defense ETF (+12-17)",
+  "E Fund CSI 300 Pharmaceutical Index ETF (+12-17)",
+  "Penghua CSI Alcoholic Drink Index ETF (+12-17)",
+  "China Universal CSI Consumption Index ETF (+12-17)",
+  "iShares Hang Seng TECH ETF (+12-17)",
+  "iShares Core MSCI China ETF (+12-17)",
+  "iShares Core SENSEX India ETF (+12-17)"
+ ],
  "replaced": [],
  "stale_why": [
   "518880.SS: 네이버 자료 없음",
   "513100.SS: 네이버 자료 없음"
  ],
- "stale_excluded": []
+ "stale_excluded": [
+  "금 ETF (화안) (12/16까지)",
+  "나스닥100 ETF (궈타이) (12/16까지)"
+ ]
 }
